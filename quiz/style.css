@@ -1,0 +1,36 @@
+:root { --ink:#1c2733; --muted:#5b6875; --line:#cfd7de; --accent:#0b5c6b; --ok:#1d6b3c; --bad:#a3262a; --paper:#fff; --ground:#eef2f4; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--ground); color:var(--ink); font:17px/1.55 "Segoe UI", system-ui, sans-serif; }
+header { max-width:680px; margin:0 auto; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+#bar { max-width:640px; margin:0 auto; height:6px; background:var(--line); border-radius:3px; overflow:hidden; }
+#fill { height:100%; width:0; background:var(--accent); }
+main { max-width:680px; margin:0 auto; padding:24px 20px 60px; outline:none; }
+h1 { font-size:1.5rem; line-height:1.3; margin:0 0 12px; }
+h2 { font-size:1.2rem; margin:0 0 8px; }
+.muted { color:var(--muted); font-size:.93rem; }
+button { font:inherit; cursor:pointer; min-height:46px; border-radius:8px; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline:3px solid #e0a100; outline-offset:2px; }
+.link { background:none; border:1px solid var(--line); padding:0 14px; color:var(--accent); }
+.primary { background:var(--accent); color:#fff; border:0; padding:0 24px; font-weight:600; }
+.primary:disabled { background:#8a98a3; cursor:not-allowed; }
+.option { display:block; width:100%; text-align:left; background:var(--paper); border:1px solid var(--line); padding:12px 16px; margin:10px 0; color:inherit; }
+.option:hover { border-color:var(--accent); }
+.stimulus { background:var(--paper); border:1px solid var(--line); border-radius:8px; margin:0 0 20px; overflow:hidden; overflow-wrap:anywhere; }
+.stimulus div { padding:8px 16px; }
+.stimulus .meta { border-bottom:1px solid var(--line); font-size:.93rem; }
+.stimulus .fake-link { color:#1a4fb4; text-decoration:underline; }
+fieldset { border:0; border-top:1px solid var(--line); margin:0; padding:16px 0; }
+legend { float:left; width:100%; padding:0; margin-bottom:8px; }
+.scale { clear:both; display:flex; gap:6px; }
+.scale label { flex:1; text-align:center; background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:8px 2px; cursor:pointer; }
+.scale input { display:block; margin:0 auto 4px; width:20px; height:20px; accent-color:var(--accent); }
+.ends { display:flex; justify-content:space-between; }
+.check { display:flex; gap:12px; margin:16px 0; }
+.check input { width:22px; height:22px; flex:none; }
+textarea { width:100%; height:140px; font:13px/1.4 Consolas, monospace; padding:10px; border:1px solid var(--line); border-radius:8px; }
+.actions { display:flex; flex-wrap:wrap; gap:10px; margin:12px 0 20px; align-items:center; }
+a.primary { display:inline-flex; align-items:center; min-height:46px; border-radius:8px; text-decoration:none; }
+dialog { border:0; border-radius:12px; padding:24px; max-width:520px; width:calc(100% - 32px); }
+dialog::backdrop { background:rgba(20,30,40,.55); }
+.modal-success h2 { color:var(--ok); }
+.modal-error h2 { color:var(--bad); }

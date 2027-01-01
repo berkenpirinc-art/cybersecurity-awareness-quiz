@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Cybersecurity Awareness Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong id="app-title"></strong>
+  <button id="lang" type="button" class="link"></button>
+</header>
+<div id="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div>
+<main id="view" tabindex="-1"></main>
+<dialog id="feedback" aria-labelledby="fb-title">
+  <h2 id="fb-title"></h2>
+  <p id="fb-text"></p>
+  <button id="fb-next" type="button" class="primary"></button>
+</dialog>
+<script src="config.js"></script>
+<script src="questions.js"></script>
+<script src="texts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

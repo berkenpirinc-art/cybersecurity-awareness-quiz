@@ -1,0 +1,16 @@
+# Participant data must never be published
+data/
+*.csv
+*.xlsx
+quiz-*.json
+responses*
+
+# Thesis files and personal documents
+*.docx
+*.pdf
+
+# Local tools
+.claude/
+__pycache__/
+.vscode/
+Thumbs.db
